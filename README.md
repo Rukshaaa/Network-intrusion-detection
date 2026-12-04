@@ -15,12 +15,14 @@ A data analytics and machine learning workflow analyzing network traffic from th
   - **Decision Tree Classifier:** **88.98% accuracy** (`96%` attack recall, `86%` attack precision).
 
 ## Repository Contents
-- `Network_Intrusion_Analysis.ipynb`: Complete end-to-end notebook covering ETL, exploratory data analysis, 10 static and interactive visualizations, leak-free `ColumnTransformer` preprocessing pipelines, model training, evaluation, and limitations.
+- `Network_Intrusion_Analysis.ipynb`: Complete end-to-end notebook covering ETL, exploratory data analysis, 11 static and interactive visualizations, leak-free `ColumnTransformer` preprocessing pipelines, model training, evaluation, and limitations.
 
 ## How to Run
 1. Click the **Open in Colab** badge at the top of `Network_Intrusion_Analysis.ipynb` (or open locally in Jupyter Notebook).
-2. Download the UNSW-NB15 CSV files (`UNSW_NB15_training-set.csv` and `UNSW_NB15_testing-set.csv`) from UNSW Canberra Cyber / Kaggle and place them in `/content` (or update `DATA_DIR` in cell 3).
+2. Download the UNSW-NB15 CSV files (`UNSW_NB15_training-set.csv` and `UNSW_NB15_testing-set.csv`) from UNSW Canberra Cyber / Kaggle and place them in `/content` (or update `DATA_DIR` in the data-loading cell).
 3. Run all cells top-to-bottom. *(Note: Interactive Plotly charts render dynamically when opened in Google Colab or Jupyter).*
 
 ## References & Attributions
-- Moustafa, Nour, and Jill Slay. *"UNSW-NB15: a comprehensive data set for network intrusion detection systems (UNSW-NB15 network data set)."* 2015 Military Communications and Information Systems Conference (MilCIS), IEEE, 2015.
+- Moustafa, Nour, and Jill Slay. *"UNSW-NB15: a comprehensive data set for network intrusion detection systems (UNSW-NB15 network data set)."* 2015 Military Communications and Information Systems Conference (MilCIS), IEEE, 2015.https://research.unsw.edu.au/projects/unsw-nb15-dataset
+
+##Project Presentation
